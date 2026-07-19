@@ -1,0 +1,36 @@
+{
+  "name": "kick-chat-replay",
+  "version": "0.1.0",
+  "description": "Log and export live Kick.com chat to NDJSON/CSV from the command line",
+  "bin": {
+    "kick-chat-replay": "bin/kick-chat-replay.js"
+  },
+  "files": [
+    "bin/"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "keywords": [
+    "kick",
+    "chat",
+    "streaming",
+    "cli",
+    "ndjson",
+    "csv",
+    "pusher",
+    "chat-log"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/flackomarketing/kick-chat-replay.git"
+  },
+  "bugs": {
+    "url": "https://github.com/flackomarketing/kick-chat-replay/issues"
+  },
+  "homepage": "https://github.com/flackomarketing/kick-chat-replay#readme",
+  "license": "MIT"
+}
