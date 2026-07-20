@@ -136,6 +136,13 @@ Chatroom IDs are stable — look it up once per channel and reuse it.
 - **No rate limits observed** on the websocket side; reading chat is passive. Be sensible: one connection per chatroom.
 - Kick can change its Pusher key, event names, or API paths at any time. This worked as of July 2026; if it breaks, open an issue.
 
+## Related
+
+This CLI logs the raw chat that clipping tools score for viral moments. If that's what you're here for:
+
+- **The open Kick clip-yield dataset** (CC BY 4.0) — 51 sessions, 613 clips, ffprobe-measured: https://clipme.com/research
+- **Best Twitch/Kick clipper, by what signal fires each pick**: https://clipme.com/best-twitch-clipper
+
 ## License
 
 [MIT](LICENSE)
