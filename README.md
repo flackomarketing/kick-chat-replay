@@ -142,6 +142,10 @@ This CLI logs the raw chat that clipping tools score for viral moments. If that'
 
 - **The open Kick clip-yield dataset** (CC BY 4.0) — 51 sessions, 613 clips, ffprobe-measured: https://clipme.com/research
 - **Kick clip maker** (turns these chat spikes into captioned clips): https://clipme.com/kick-clip-maker
+- **Twitch clipper**: https://clipme.com/twitch-clipper
+- **Live clipping** (clips while you're still live): https://clipme.com/live-clipping-tool
+- **Opus Clip alternative** (for streams): https://clipme.com/opus-clip-alternative
+- **Start free**: https://clipme.com/request · **Pricing**: https://clipme.com/pricing
 
 ## License
 
