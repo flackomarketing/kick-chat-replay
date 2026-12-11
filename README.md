@@ -141,7 +141,7 @@ Chatroom IDs are stable — look it up once per channel and reuse it.
 This CLI logs the raw chat that clipping tools score for viral moments. If that's what you're here for:
 
 - **The open Kick clip-yield dataset** (CC BY 4.0) — 51 sessions, 613 clips, ffprobe-measured: https://clipme.com/research
-- **Best Twitch/Kick clipper, by what signal fires each pick**: https://clipme.com/best-twitch-clipper
+- **Kick clip maker** (turns these chat spikes into captioned clips): https://clipme.com/kick-clip-maker
 
 ## License
 
